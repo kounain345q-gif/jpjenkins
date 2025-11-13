@@ -1,0 +1,21 @@
+pipeline{
+agent any
+stages {
+stage('checkout'){
+steps{
+git branch:'main',
+url:'https://github.com/...
+}
+}
+stage('Build'){
+steps{
+echo('Building...'
+}
+}
+stage('Test'){
+steps{
+echo "Testing"
+}
+}
+}
+}
